@@ -1,1 +1,1 @@
-# java5
+# java.h
